@@ -2,4 +2,4 @@
 # Sam Abbasi
 Frontend Developer passionate about building responsive and interactive websites using HTML, CSS, JavaScript, and React.
 ## Live Demo
-[Visit Portfolio](sameer-abbasi.netlify.app)
+( [live demo ](https://sameer-abbasi.netlify.app/))
